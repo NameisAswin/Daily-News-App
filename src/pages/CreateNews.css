@@ -1,0 +1,64 @@
+/* ─── Create Page ────────────────────────────────────────────── */
+.create-page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding: 36px 24px 80px;
+}
+
+.create-inner {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.create-back-btn {
+  align-self: flex-start;
+}
+
+/* ─── Header ─────────────────────────────────────────────────── */
+.create-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.create-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.create-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+}
+
+.create-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+/* ─── Form Card ──────────────────────────────────────────────── */
+.create-card {
+  background: #141414;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 30px;
+}
+
+/* ─── Responsive ─────────────────────────────────────────────── */
+@media (max-width: 640px) {
+  .create-page { padding: 24px 16px 60px; }
+  .create-card { padding: 20px; }
+}

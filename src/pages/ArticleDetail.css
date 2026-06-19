@@ -1,0 +1,131 @@
+.article-detail-page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding: 40px 24px 80px;
+}
+
+.article-detail-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.article-detail-inner.loading,
+.article-detail-inner.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  text-align: center;
+  gap: 16px;
+}
+
+.spinner-large {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(255,255,255,0.1);
+  border-top-color: var(--accent-primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.error-icon {
+  color: var(--accent-primary);
+}
+
+.back-btn {
+  margin-bottom: 32px;
+}
+
+.article-header {
+  margin-bottom: 32px;
+}
+
+.article-tag {
+  font-family: 'Oswald', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--accent-primary);
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.article-title {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.article-description {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 24px;
+  font-weight: 400;
+  border-left: 3px solid var(--border-medium);
+  padding-left: 16px;
+}
+
+.article-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.meta-divider {
+  opacity: 0.5;
+}
+
+.article-hero-image {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 40px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+
+.article-hero-image img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+.article-body {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.article-body p {
+  margin-bottom: 20px;
+}
+
+.article-body p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .article-detail-page {
+    padding: 24px 16px 60px;
+  }
+  
+  .article-title {
+    font-size: 28px;
+  }
+  
+  .article-description {
+    font-size: 16px;
+  }
+  
+  .article-body {
+    font-size: 16px;
+  }
+}
